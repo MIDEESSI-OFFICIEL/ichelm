@@ -87,7 +87,7 @@ document.querySelectorAll('[data-pas]').forEach(b => b.addEventListener('click',
   bande.scrollBy({ left: b.dataset.pas * (bande.children[1].offsetLeft - bande.children[0].offsetLeft), behavior: calme.matches ? 'auto' : 'smooth' })));
 
 /* ---------- La demande ---------- */
-const WHATSAPP = ''; // numéro de Michel, au format 229XXXXXXXX. Vide : WhatsApp demande à qui envoyer.
+const WHATSAPP = '22945510322'; // Michel, sans le 01
 document.getElementById('demande').addEventListener('submit', e => {
   e.preventDefault();
   const d = new FormData(e.target), date = d.get('date'), lieu = d.get('lieu').trim();

@@ -193,3 +193,5 @@ dialog button { min-height: 52px; font-weight: 700; text-decoration: underline; 
   .js #demande .action { scale: .6; opacity: 0; }
   .js #demande .action.apparu { scale: 1; opacity: 1; transition: scale .45s .5s cubic-bezier(.2, 1.5, .4, 1), opacity .2s .5s; }
 }
+.mail { margin: 28px 0 0; font-size: 18px; color: #b9aec6; }
+.mail a { display: inline-block; padding: 10px 0; color: #fff; font-weight: 700; text-underline-offset: 5px; }
